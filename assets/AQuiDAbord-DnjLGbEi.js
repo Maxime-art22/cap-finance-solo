@@ -1,0 +1,1 @@
+import{Z as o,j as s,C as u,_ as d}from"./index-DpAMM4je.js";function j({fiche:n,enregistrer:r,fermer:t,titre:a,children:i}){const e=o(n);return e?s.jsxs(u,{titre:a,fermer:t,children:[s.jsx("h2",{className:"n-geant",children:"Une question d’abord"}),s.jsx(d,{fiche:n,bien:e,enregistrer:r})]}):i}export{j as A};
