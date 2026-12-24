@@ -1,0 +1,1 @@
+import{$ as o,j as s,C as u,a0 as d}from"./index-D0VLrI62.js";function j({fiche:n,enregistrer:r,fermer:a,titre:t,children:i}){const e=o(n);return e?s.jsxs(u,{titre:t,fermer:a,children:[s.jsx("h2",{className:"n-geant",children:"Une question d’abord"}),s.jsx(d,{fiche:n,bien:e,enregistrer:r})]}):i}export{j as A};
